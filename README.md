@@ -20,7 +20,7 @@ FPGA/
 
 | 编号 | 目录 | 说明 |
 | :--- | :--- | :--- |
-| 01 | `projects/01_led_blink` | LED 闪烁实验（待从 Vivado 另存迁入） |
+| 01 | `projects/01_led_blink` | LED 闪烁实验（`led_blink.xpr`，含 `clk_wiz_0` 时钟 IP） |
 
 ## 日常使用约定
 
