@@ -1,0 +1,53 @@
+# ============================================
+# Xilinx / AMD Vivado build & cache artifacts
+# ============================================
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+*.hbs/
+*.ioplanning/
+*.tmp/
+*.srcs/utils_1/
+.Xil/
+xsim.dir/
+
+# Generated binaries, checkpoints, waveforms, reports
+*.dcp
+*.bit
+*.bin
+*.mcs
+*.prm
+*.ltx
+*.pb
+*.wdb
+*.vcd
+*.saif
+*.edn
+*.ngc
+
+# Vivado logs & journals
+*.jou
+*.log
+*.str
+*.dmp
+vivado*.backup.*
+hs_err_pid*.log
+usage_statistics_webtalk.*
+webtalk*
+tight_setup_hold_pins.txt
+
+# ============================================
+# OS & IDE / Editor files
+# ============================================
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
